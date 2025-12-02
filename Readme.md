@@ -20,6 +20,11 @@ react-node/
 └── backend/            # Node.js + Express + PostgreSQL
 ```
 ```
+react-go/
+├── Frontend/           # React.js, Redux, React Router DOM, Tailwind CSS
+└── Backend/             # Go + MySQL
+```
+```
 react-php/
 ├── Frontend/           # React.js, Redux, React Router DOM, Tailwind CSS
 └── Backend/             # PHP + MySQL
@@ -32,7 +37,7 @@ react-python/
 
 ## 🎯 Skill Test Problems
 
-### 🧪**Problem 1: Frontend Developer Challenge - REACT - TYPESCRIPT**
+### 🧪**Problem 1: Frontend Developer Challenge - REACT**
 **Fix "Add New Notice" Page**
 ```bash
 - Location: '/react-node/frontend'
@@ -42,17 +47,25 @@ react-python/
 - Expected Fix: Ensure description field is properly bound and submitted
 ```
 
-### 🧪**Problem 2: Backend Developer Challenge - JABA**
+### 🧪**Problem 2: Backend Developer Challenge - Node.js**
 **Complete CRUD Operations in Student Management**
 ```bash
-- Location: '\react-java\Backend\DAA\DAA\src\main\java\com\nam\controller\AuthController.java'
-- Issue: Implement missing CRUD operations
-- Skills Tested: Spring Boot, Data, Security, JPA / Hibernate, PostgreSQL, Razorpay
-- Expected Implementation: 'SignUp', 'SignIn', 'RefreshToken' and 'SignOut' operations
-- After completing, check that frontend part works well concurrently with backend without any issues
+- Location: '/react-node/backend/src/modules/students/students-controller.js'
+- Issue: Implement missing CRUD operations for student management
+- Skills Tested: Node.js, Express, PostgreSQL, API design, Error handling
+- Expected Implementation: Full Create, Read, Update, Delete operations
 ```
 
-### 🧪**Problem 3: Backend Developer Challenge - PYTHON**
+### 🧪**Problem 3: Backend Developer Challenge - GO**
+**Complete CRUD Operations in Student Management**
+```bash
+- Location: '\react-go\backend\controllers\student.go'
+- Issue: Implement missing CRUD operations for student management
+- Skills Tested: Go, API design, Error handling
+- Expected Implementation: Full Update, Delete operations
+```
+
+### 🧪**Problem 4: Backend Developer Challenge - PYTHON**
 **Complete Register & SignIn Operations in Student Management**
 ```bash
 - Location: '\react-python\Backend\accounts\user_views.py'
@@ -62,16 +75,17 @@ react-python/
 - After completing, check that frontend part works well concurrently with backend without any issues
 ```
 
-### 🧪**Problem 4: Backend Developer Challenge - Node.js**
-**Complete CRUD Operations in Student Management**
+### 🧪**Problem 5: Backend Developer Challenge - JABA**
+**Complete SignUp, SignIn, RefreshToken, SignOut Operations in Student Management**
 ```bash
-- Location: '/react-node/backend/src/modules/students/students-controller.js'
-- Issue: Implement missing CRUD operations for student management
-- Skills Tested: Node.js, Express, PostgreSQL, API design, Error handling
-- Expected Implementation: Full Create, Read, Update, Delete operations
+- Location: '\react-java\Backend\DAA\DAA\src\main\java\com\nam\controller\AuthController.java'
+- Issue: Implement missing CRUD operations
+- Skills Tested: Spring Boot, Data, Security, JPA / Hibernate, PostgreSQL, Razorpay
+- Expected Implementation: 'SignUp', 'SignIn', 'RefreshToken' and 'SignOut' operations
+- After completing, check that frontend part works well concurrently with backend without any issues
 ```
 
-### 🧪**Problem 5: Backend Developer Challenge - .NET**
+### 🧪**Problem 6: Backend Developer Challenge - .NET**
 **Complete CRUD Operations in Student Management**
 ```bash
 - Location: '\react-.net\Backend\Controllers\StudentController.cs'
@@ -81,27 +95,13 @@ react-python/
 - After completing, check that frontend part works well concurrently with backend without any issues
 ```
 
-### 🧪**Problem 6: Backend Developer Challenge - PHP**
+### 🧪**Problem 7: Backend Developer Challenge - PHP**
 **Complete Getting Users Operations in Student Marketplace**
 ```bash
 - Location: '\react-php\backend\admin\get_users.php'
 - Issue: Implement missing Getting Users operations for student marketplace
 - Skills Tested: PHP, MySQL, API design, Error handling
 - Expected Implementation: Full Getting Users operation
-- After completing, check that frontend part works well concurrently with backend without any issues
-```
-
-### 🧪**Problem 7: Backend Developer Challenge - GO**
-**Build PDF Report Generation Microservice via API Integration**
-```bash
-- Objective: Create a standalone microservice in Go to generate PDF reports for students by consuming the existing Node.js backend API.
-- Location: A new 'go-service/' directory at the root of the project.
-- Description: This service will connect to the existing Node.js backend '/api/v1/students/:id' endpoint to fetch student data, and then use the returned JSON to generate a downloadable PDF report.
-- Skills Tested: Golang, REST API consumption, JSON parsing, file generation, microservice integration.
-- Requirements:
-  - Create a new endpoint 'GET /api/v1/students/:id/report' in the Go service.
-  - The Go service must not connect directly to the database; it must fetch data from the Node.js API.
-  - The developer must have the PostgreSQL database and the Node.js backend running to complete this task.
 - After completing, check that frontend part works well concurrently with backend without any issues
 ```
 
